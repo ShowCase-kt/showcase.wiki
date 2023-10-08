@@ -15,7 +15,7 @@ plugins {
 
 ## Usage
 
-for ex. :
+You can access the package IDs via the ShowCase object, here's an example:
 ```kotlin
 dependencies {
    implementation(ShowCase())
@@ -23,7 +23,7 @@ dependencies {
 ```
 
 
-## Available dependencies
+## Available dependencies in the ShowCase object
 
 ```
 ShowCase() - all dependencies in one bundle
