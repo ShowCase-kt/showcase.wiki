@@ -24,8 +24,13 @@ dependencies {
 ## Available dependencies
 
 ShowCase() - all dependencies in one bundle
+
  ⤷ ShowCase.Core - Core dependency providing basic stuff for making slideshows.
+
  ⤷ ShowCase.Themes() -> All official themes in one package
+
   ⤷ ShowCase.Themes.nova -> The recommended theme for most slideshows
+
  ⤷ ShowCase.Exports() -> All official exports in one package
+
   ⤷ ShowCase.Exports.pptx -> ShowCase pptx export(for now only for jvm, it uses POI)
