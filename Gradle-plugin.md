@@ -23,7 +23,7 @@ dependencies {
 
 ## Available dependencies
 
-```
+```kotlin
 ShowCase() - all dependencies in one bundle
   ⤷ ShowCase.Core - Core dependency providing basic stuff for making slideshows.
   ⤷ ShowCase.Themes() -> All official themes in one package
