@@ -8,11 +8,17 @@ To install the ShowCase gradle plugin simply:
 ```kotlin
 plugins {
     id("io.github.rebokdev.ShowCase-Gradle")
-}```
+}
+```
 
 ## Usage
 
 for ex. :
+```kotlin
+dependencies {
+   implementation(ShowCase())
+}
+```
 
 
 ## Available dependencies
