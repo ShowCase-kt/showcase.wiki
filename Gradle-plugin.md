@@ -1,4 +1,3 @@
-# Gradle plugin
 **A nice way to manage the ShowCase dependencies**
 
 
