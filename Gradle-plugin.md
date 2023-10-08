@@ -1,6 +1,6 @@
 # Gradle plugin
-### A nice way to manage the ShowCase dependencies
-##### It was added in ShowCase 0.2.9, together with new project architecture.
+**A nice way to manage the ShowCase dependencies**
+It was added in ShowCase 0.2.9, together with new project architecture.
 
 ## Installation
 
